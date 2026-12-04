@@ -1,7 +1,7 @@
 {
   "kind": "crown-profile-index",
   "schemaVersion": 1,
-  "generatedAt": "2026-11-26T07:06:57Z",
+  "generatedAt": "2026-11-26T11:58:53Z",
   "profiles": [
     {
       "bundleId": "crown.crown-profile.3dc63735",
@@ -250,6 +250,23 @@
         "heightPx": 2712,
         "densityDpi": 520,
         "density": 3.25,
+        "orientation": "portrait"
+      }
+    },
+    {
+      "bundleId": "crown.crown-profile.5f2bf323",
+      "name": "明日方舟：终末地",
+      "summary": "基本上满足远程游玩",
+      "author": "whale9264",
+      "game": "明日方舟：终末地",
+      "tags": [],
+      "updatedAt": "2026-11-26T11:58:53Z",
+      "url": "../profiles/crown-profile/crown-profile-5f2bf323.crown.json",
+      "layoutBasis": {
+        "widthPx": 1440,
+        "heightPx": 3168,
+        "densityDpi": 640,
+        "density": 4,
         "orientation": "portrait"
       }
     },

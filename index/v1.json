@@ -1,7 +1,7 @@
 {
   "kind": "crown-profile-index",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T18:19:57Z",
+  "generatedAt": "2026-12-04T16:44:55Z",
   "profiles": [
     {
       "bundleId": "crown.crown-profile.3dc63735",
@@ -123,6 +123,25 @@
         "heightPx": 2400,
         "densityDpi": 450,
         "density": 2.8125,
+        "orientation": "portrait"
+      }
+    },
+    {
+      "bundleId": "crown.15t.78fba1f5",
+      "name": "鸣潮 · 一加 15T",
+      "summary": "紧密适配一加15T-1080p分辨率",
+      "author": "咯咯哒",
+      "game": "鸣潮",
+      "tags": [
+        "鸣潮"
+      ],
+      "updatedAt": "2026-12-04T16:44:55Z",
+      "url": "../profiles/crown-profile/15t-78fba1f5.crown.json",
+      "layoutBasis": {
+        "widthPx": 1080,
+        "heightPx": 2344,
+        "densityDpi": 480,
+        "density": 3,
         "orientation": "portrait"
       }
     },

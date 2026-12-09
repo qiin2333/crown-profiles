@@ -1,7 +1,7 @@
 {
   "kind": "crown-profile-index",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T16:44:55Z",
+  "generatedAt": "2026-12-05T20:51:04Z",
   "profiles": [
     {
       "bundleId": "crown.crown-profile.3dc63735",
@@ -304,6 +304,25 @@
         "densityDpi": 420,
         "density": 2.625,
         "orientation": "portrait"
+      }
+    },
+    {
+      "bundleId": "crown.crown-profile.92319e85",
+      "name": "地平线-手柄",
+      "summary": "地平线赛车手柄映射：双摇杆 + 扳机/肩键 + ABXY 全按键布局，适配 2304×1440 横屏，导入即玩。",
+      "author": "Roambus",
+      "game": "极限竞速-地平线",
+      "tags": [
+        "赛车游戏"
+      ],
+      "updatedAt": "2026-12-05T20:51:04Z",
+      "url": "../profiles/crown-profile/crown-profile-92319e85.crown.json",
+      "layoutBasis": {
+        "widthPx": 2304,
+        "heightPx": 1440,
+        "densityDpi": 400,
+        "density": 2.5,
+        "orientation": "landscape"
       }
     },
     {

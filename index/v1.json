@@ -1,7 +1,7 @@
 {
   "kind": "crown-profile-index",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T16:20:40Z",
+  "generatedAt": "2026-12-07T20:30:33Z",
   "profiles": [
     {
       "bundleId": "crown.crown-profile.3dc63735",
@@ -159,6 +159,25 @@
         "heightPx": 1866,
         "densityDpi": 360,
         "density": 2.25,
+        "orientation": "portrait"
+      }
+    },
+    {
+      "bundleId": "crown.1k.a541ab3f",
+      "name": "蓝色星原（1k画面）",
+      "summary": "提供一个过渡方案",
+      "author": "绘梨衣awa",
+      "game": "蓝色星原",
+      "tags": [
+        "黄鸡"
+      ],
+      "updatedAt": "2026-12-07T20:30:33Z",
+      "url": "../profiles/crown-profile/1k-a541ab3f.crown.json",
+      "layoutBasis": {
+        "widthPx": 1080,
+        "heightPx": 2202,
+        "densityDpi": 480,
+        "density": 3,
         "orientation": "portrait"
       }
     },

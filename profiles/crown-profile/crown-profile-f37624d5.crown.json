@@ -1,0 +1,34 @@
+{
+  "kind": "crown-profile-bundle",
+  "schemaVersion": 1,
+  "bundleId": "crown.crown-profile.f37624d5",
+  "name": "平板原神隐藏按键",
+  "summary": "平板分辨率2800*1840。\n此配置唯一按钮用于直接切换到另一套配置“平板原神”，与此配置互相切换，可以达到快捷显示\/隐藏按键的效果。",
+  "compatibility": {
+    "minAppVersionCode": 121531003,
+    "profilePayloadVersion": 10
+  },
+  "profile": {
+    "profileId": "public-payload-f37624d541dfb5910c2af77c147044ea343e23e4e145a23708e840519841b002",
+    "name": "平板原神隐藏按键",
+    "payload": "{\"elements\":\"[{\\\"element_height\\\":129,\\\"normalTextColor\\\":-321665853,\\\"element_radius\\\":39,\\\"pressedTextColor\\\":-152250412,\\\"config_id\\\":1796573134215,\\\"element_color\\\":16777215,\\\"element_flag1\\\":1,\\\"element_layer\\\":50,\\\"element_thick\\\":5,\\\"element_value\\\":\\\"DCS:1795967925343\\\",\\\"element_width\\\":127,\\\"element_text\\\":\\\"\\\",\\\"element_type\\\":0,\\\"element_pressed_color\\\":-1194551665,\\\"element_central_x\\\":120,\\\"element_central_y\\\":806,\\\"element_id\\\":1796573291756,\\\"element_background_color\\\":616078488,\\\"textSizePercent\\\":25}]\",\"md5\":\"bb9382b0861dfa83cc2af97d97def42d\",\"settings\":\"{\\\"touch_enable\\\":\\\"true\\\",\\\"touch_mode\\\":\\\"true\\\",\\\"enhanced_touch\\\":\\\"false\\\",\\\"config_id\\\":1796573134215,\\\"apply_mouse_wheel_speed\\\":0,\\\"config_name\\\":\\\"平板原神隐藏按键\\\",\\\"apply_touchpad_sensitivity\\\":0,\\\"touch_sense\\\":100}\",\"version\":10}",
+    "payloadSha256": "f37624d541dfb5910c2af77c147044ea343e23e4e145a23708e840519841b002"
+  },
+  "createdAt": "2026-12-06T16:20:40Z",
+  "updatedAt": "2026-12-06T16:20:40Z",
+  "packageName": "com.limelight.qiin",
+  "layoutBasis": {
+    "widthPx": 1840,
+    "heightPx": 2800,
+    "densityDpi": 360,
+    "density": 2.25,
+    "orientation": "portrait"
+  },
+  "author": {
+    "name": "chiangkaishek9876"
+  },
+  "game": {
+    "name": "原神"
+  },
+  "appVersionName": "12.15.33"
+}

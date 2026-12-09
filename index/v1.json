@@ -1,7 +1,7 @@
 {
   "kind": "crown-profile-index",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T20:51:04Z",
+  "generatedAt": "2026-12-06T16:19:15Z",
   "profiles": [
     {
       "bundleId": "crown.crown-profile.3dc63735",
@@ -323,6 +323,23 @@
         "densityDpi": 400,
         "density": 2.5,
         "orientation": "landscape"
+      }
+    },
+    {
+      "bundleId": "crown.crown-profile.c160d137",
+      "name": "平板原神",
+      "summary": "平板分辨率2800*1840。\n其中“隐藏”按钮用于直接切换到另一套配置“平板原神隐藏按键”，与此配置互相切换，可以达到快捷显示/隐藏按键的效果。",
+      "author": "chiangkaishek9876",
+      "game": "原神",
+      "tags": [],
+      "updatedAt": "2026-12-06T16:19:15Z",
+      "url": "../profiles/crown-profile/crown-profile-c160d137.crown.json",
+      "layoutBasis": {
+        "widthPx": 1840,
+        "heightPx": 2800,
+        "densityDpi": 360,
+        "density": 2.25,
+        "orientation": "portrait"
       }
     },
     {

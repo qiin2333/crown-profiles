@@ -1,7 +1,7 @@
 {
   "kind": "crown-profile-index",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T20:30:33Z",
+  "generatedAt": "2026-12-11T16:53:29Z",
   "profiles": [
     {
       "bundleId": "crown.crown-profile.3dc63735",
@@ -375,6 +375,23 @@
         "heightPx": 2400,
         "densityDpi": 420,
         "density": 2.625,
+        "orientation": "portrait"
+      }
+    },
+    {
+      "bundleId": "crown.crown-profile.d99ee514",
+      "name": "星布谷地",
+      "summary": "右上角一键隐藏按钮方便触屏点击，右半屏触控板控件滑视角好使",
+      "author": "gmaox",
+      "game": "星布谷地",
+      "tags": [],
+      "updatedAt": "2026-12-11T16:53:29Z",
+      "url": "../profiles/crown-profile/crown-profile-d99ee514.crown.json",
+      "layoutBasis": {
+        "widthPx": 1080,
+        "heightPx": 2400,
+        "densityDpi": 480,
+        "density": 3,
         "orientation": "portrait"
       }
     },

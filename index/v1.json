@@ -1,7 +1,7 @@
 {
   "kind": "crown-profile-index",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T17:53:06Z",
+  "generatedAt": "2026-12-18T09:28:16Z",
   "profiles": [
     {
       "bundleId": "crown.crown-profile.3dc63735",
@@ -250,6 +250,23 @@
         "heightPx": 1920,
         "densityDpi": 369,
         "density": 2.3062500953674316,
+        "orientation": "portrait"
+      }
+    },
+    {
+      "bundleId": "crown.crown-profile.17195c60",
+      "name": "绝区零",
+      "summary": "",
+      "author": "4367686",
+      "game": "全面屏绝区零",
+      "tags": [],
+      "updatedAt": "2026-12-18T09:28:16Z",
+      "url": "../profiles/crown-profile/crown-profile-17195c60.crown.json",
+      "layoutBasis": {
+        "widthPx": 1440,
+        "heightPx": 3168,
+        "densityDpi": 640,
+        "density": 4,
         "orientation": "portrait"
       }
     },

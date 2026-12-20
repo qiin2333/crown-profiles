@@ -1,7 +1,7 @@
 {
   "kind": "crown-profile-index",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T16:53:29Z",
+  "generatedAt": "2026-12-16T17:53:06Z",
   "profiles": [
     {
       "bundleId": "crown.crown-profile.3dc63735",
@@ -681,6 +681,23 @@
         "heightPx": 2560,
         "densityDpi": 360,
         "density": 2.25,
+        "orientation": "portrait"
+      }
+    },
+    {
+      "bundleId": "crown.sekiro-v1.0.c502dc0d",
+      "name": "只狼Sekiro v1.0",
+      "summary": "",
+      "author": "LingFlower",
+      "game": "Sekiro Shadow Die Twice(只狼：影逝二度)",
+      "tags": [],
+      "updatedAt": "2026-12-16T17:53:06Z",
+      "url": "../profiles/sekiro-shadow-die-twice/sekiro-v1.0-c502dc0d.crown.json",
+      "layoutBasis": {
+        "widthPx": 1080,
+        "heightPx": 2289,
+        "densityDpi": 480,
+        "density": 3,
         "orientation": "portrait"
       }
     },

@@ -1,0 +1,31 @@
+{
+  "kind": "crown-profile-bundle",
+  "schemaVersion": 1,
+  "bundleId": "crown.crown-profile.25ee7c12",
+  "name": "塞雷卡",
+  "summary": "",
+  "compatibility": {
+    "minAppVersionCode": 121531020,
+    "profilePayloadVersion": 10
+  },
+  "profile": {
+    "profileId": "public-payload-25ee7c12341ad62e157d388c1b4a9e80fc89a01646c01b0dfea03dc65ad07017",
+    "name": "塞雷卡",
+    "payload": "{\"elements\":\"[]\",\"md5\":\"212c49ddf54310694b14996af84326cb\",\"settings\":\"{\\\"touch_enable\\\":\\\"true\\\",\\\"touch_mode\\\":\\\"true\\\",\\\"enhanced_touch\\\":\\\"false\\\",\\\"config_id\\\":1797626691264,\\\"apply_mouse_wheel_speed\\\":0,\\\"config_name\\\":\\\"塞雷卡\\\",\\\"apply_touchpad_sensitivity\\\":0,\\\"touch_sense\\\":100}\",\"version\":10}",
+    "payloadSha256": "25ee7c12341ad62e157d388c1b4a9e80fc89a01646c01b0dfea03dc65ad07017"
+  },
+  "createdAt": "2026-12-22T18:33:36Z",
+  "updatedAt": "2026-12-22T18:33:36Z",
+  "packageName": "com.limelight.qiin",
+  "layoutBasis": {
+    "widthPx": 1216,
+    "heightPx": 2640,
+    "densityDpi": 560,
+    "density": 3.5,
+    "orientation": "portrait"
+  },
+  "author": {
+    "name": "sproutowo"
+  },
+  "appVersionName": "12.18.1"
+}

@@ -1,0 +1,34 @@
+{
+  "kind": "crown-profile-bundle",
+  "schemaVersion": 1,
+  "bundleId": "crown.crown-profile.30cf79a8",
+  "name": "塞雷卡",
+  "summary": "",
+  "compatibility": {
+    "minAppVersionCode": 121531020,
+    "profilePayloadVersion": 10
+  },
+  "profile": {
+    "profileId": "public-payload-30cf79a83fafb08204d0b41fe4d8b6c0c1ca8421ebab0bd70d7c2c2987d4dd77",
+    "name": "塞雷卡",
+    "payload": "{\"elements\":\"[]\",\"md5\":\"cebd2fcd3a8f36d1f6acc6cccc9efe54\",\"settings\":\"{\\\"touch_enable\\\":\\\"true\\\",\\\"touch_mode\\\":\\\"true\\\",\\\"enhanced_touch\\\":\\\"false\\\",\\\"config_id\\\":1797626684864,\\\"apply_mouse_wheel_speed\\\":0,\\\"config_name\\\":\\\"塞雷卡\\\",\\\"apply_touchpad_sensitivity\\\":0,\\\"touch_sense\\\":100}\",\"version\":10}",
+    "payloadSha256": "30cf79a83fafb08204d0b41fe4d8b6c0c1ca8421ebab0bd70d7c2c2987d4dd77"
+  },
+  "createdAt": "2026-12-22T18:33:08Z",
+  "updatedAt": "2026-12-22T18:33:08Z",
+  "packageName": "com.limelight.qiin",
+  "layoutBasis": {
+    "widthPx": 1216,
+    "heightPx": 2640,
+    "densityDpi": 560,
+    "density": 3.5,
+    "orientation": "portrait"
+  },
+  "author": {
+    "name": "sproutowo"
+  },
+  "game": {
+    "name": "赛雷卡"
+  },
+  "appVersionName": "12.18.1"
+}

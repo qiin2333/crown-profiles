@@ -1,7 +1,7 @@
 {
   "kind": "crown-profile-index",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T09:28:16Z",
+  "generatedAt": "2026-12-20T14:18:14Z",
   "profiles": [
     {
       "bundleId": "crown.crown-profile.3dc63735",
@@ -339,6 +339,23 @@
         "heightPx": 2322,
         "densityDpi": 420,
         "density": 2.625,
+        "orientation": "portrait"
+      }
+    },
+    {
+      "bundleId": "crown.crown-profile.70d97c36",
+      "name": "坑坑的原神",
+      "summary": "分辨率3200X1440,还原手机操作，有单独至冬区域配置",
+      "author": "chunjianlajichi",
+      "game": "原神",
+      "tags": [],
+      "updatedAt": "2026-12-20T14:18:14Z",
+      "url": "../profiles/crown-profile/crown-profile-70d97c36.crown.json",
+      "layoutBasis": {
+        "widthPx": 1440,
+        "heightPx": 3200,
+        "densityDpi": 480,
+        "density": 3,
         "orientation": "portrait"
       }
     },

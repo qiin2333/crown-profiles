@@ -1,0 +1,37 @@
+{
+  "kind": "crown-profile-bundle",
+  "schemaVersion": 1,
+  "bundleId": "crown.galgame.7c3c6731",
+  "name": "galgame",
+  "summary": "",
+  "compatibility": {
+    "minAppVersionCode": 121531022,
+    "profilePayloadVersion": 10
+  },
+  "profile": {
+    "profileId": "public-payload-7c3c6731eb1d334e89e1f452e2df91336c452b4b6f61608b2f9e044ee1cbd371",
+    "name": "galgame",
+    "payload": "{\"elements\":\"[{\\\"element_height\\\":180,\\\"normalTextColor\\\":-218103809,\\\"element_radius\\\":53,\\\"pressedTextColor\\\":-1,\\\"config_id\\\":1798196628298,\\\"element_color\\\":-862280008,\\\"element_flag1\\\":1,\\\"element_layer\\\":50,\\\"element_thick\\\":3,\\\"element_value\\\":\\\"k66\\\",\\\"element_width\\\":180,\\\"element_text\\\":\\\"Enter ↵\\\",\\\"element_type\\\":0,\\\"extra_attributes\\\":\\\"{\\\\\\\"materialPreset\\\\\\\":\\\\\\\"frosted_glass\\\\\\\",\\\\\\\"refW\\\\\\\":3200,\\\\\\\"refH\\\\\\\":1440,\\\\\\\"anchorX\\\\\\\":0.9284375,\\\\\\\"anchorY\\\\\\\":0.625,\\\\\\\"relW\\\\\\\":0.125,\\\\\\\"relH\\\\\\\":0.125}\\\",\\\"element_pressed_color\\\":-10177034,\\\"element_central_x\\\":2971,\\\"element_central_y\\\":900,\\\"element_id\\\":1798196646212,\\\"element_background_color\\\":1007752738,\\\"textSizePercent\\\":28},{\\\"element_down_value\\\":\\\"null\\\",\\\"element_up_value\\\":\\\"k31\\\",\\\"element_height\\\":180,\\\"normalTextColor\\\":-218103809,\\\"element_radius\\\":53,\\\"element_left_value\\\":\\\"null\\\",\\\"pressedTextColor\\\":-1,\\\"config_id\\\":1798196628298,\\\"element_color\\\":-862280008,\\\"element_flag1\\\":1,\\\"element_layer\\\":50,\\\"element_thick\\\":3,\\\"element_value\\\":\\\"k59\\\",\\\"element_width\\\":180,\\\"element_text\\\":\\\"超分\\\",\\\"element_type\\\":3,\\\"extra_attributes\\\":\\\"{\\\\\\\"materialPreset\\\\\\\":\\\\\\\"frosted_glass\\\\\\\",\\\\\\\"refW\\\\\\\":3200,\\\\\\\"refH\\\\\\\":1440,\\\\\\\"anchorX\\\\\\\":0.073125,\\\\\\\"anchorY\\\\\\\":0.3472222,\\\\\\\"relW\\\\\\\":0.125,\\\\\\\"relH\\\\\\\":0.125}\\\",\\\"element_pressed_color\\\":-10177034,\\\"element_central_x\\\":234,\\\"element_central_y\\\":500,\\\"element_id\\\":1798196708133,\\\"element_right_value\\\":\\\"null\\\",\\\"element_background_color\\\":1007752738,\\\"textSizePercent\\\":26},{\\\"element_height\\\":180,\\\"normalTextColor\\\":-218103809,\\\"element_radius\\\":53,\\\"pressedTextColor\\\":-1,\\\"config_id\\\":1798196628298,\\\"element_color\\\":-862280008,\\\"element_flag1\\\":1,\\\"element_layer\\\":50,\\\"element_thick\\\":3,\\\"element_value\\\":\\\"k111\\\",\\\"element_width\\\":180,\\\"element_text\\\":\\\"Esc\\\",\\\"element_type\\\":0,\\\"extra_attributes\\\":\\\"{\\\\\\\"materialPreset\\\\\\\":\\\\\\\"frosted_glass\\\\\\\",\\\\\\\"refW\\\\\\\":3200,\\\\\\\"refH\\\\\\\":1440,\\\\\\\"anchorX\\\\\\\":0.0740625,\\\\\\\"anchorY\\\\\\\":0.20833333,\\\\\\\"relW\\\\\\\":0.125,\\\\\\\"relH\\\\\\\":0.125,\\\\\\\"iconId\\\\\\\":\\\\\\\"menu\\\\\\\",\\\\\\\"contentMode\\\\\\\":2}\\\",\\\"element_pressed_color\\\":-10177034,\\\"element_central_x\\\":237,\\\"element_central_y\\\":300,\\\"element_id\\\":1798196792892,\\\"element_background_color\\\":1007752738,\\\"textSizePercent\\\":28}]\",\"md5\":\"b56b70f79c5c90c5e9d1c1fdea38fe0d\",\"settings\":\"{\\\"touch_enable\\\":\\\"true\\\",\\\"touch_mode\\\":\\\"true\\\",\\\"enhanced_touch\\\":\\\"false\\\",\\\"config_id\\\":1798196628298,\\\"apply_mouse_wheel_speed\\\":0,\\\"config_name\\\":\\\"galgame\\\",\\\"apply_touchpad_sensitivity\\\":0,\\\"touch_sense\\\":100}\",\"version\":10}",
+    "payloadSha256": "7c3c6731eb1d334e89e1f452e2df91336c452b4b6f61608b2f9e044ee1cbd371"
+  },
+  "createdAt": "2026-12-25T11:13:09Z",
+  "updatedAt": "2026-12-25T11:13:09Z",
+  "packageName": "com.limelight.qiin",
+  "layoutBasis": {
+    "widthPx": 1440,
+    "heightPx": 3200,
+    "densityDpi": 600,
+    "density": 3.75,
+    "orientation": "portrait"
+  },
+  "author": {
+    "name": "jiana989"
+  },
+  "game": {
+    "name": "galgame"
+  },
+  "tags": [
+    "galgame"
+  ],
+  "appVersionName": "12.18.11"
+}

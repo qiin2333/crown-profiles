@@ -1,7 +1,7 @@
 {
   "kind": "crown-profile-index",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T14:18:14Z",
+  "generatedAt": "2026-12-22T07:16:02Z",
   "profiles": [
     {
       "bundleId": "crown.crown-profile.3dc63735",
@@ -659,6 +659,23 @@
         "heightPx": 2400,
         "densityDpi": 440,
         "density": 2.75,
+        "orientation": "portrait"
+      }
+    },
+    {
+      "bundleId": "crown.nova9pro.18267c5a",
+      "name": "nova9pro",
+      "summary": "",
+      "author": "xjw2005",
+      "game": "",
+      "tags": [],
+      "updatedAt": "2026-12-22T07:16:02Z",
+      "url": "../profiles/general/nova9pro-18267c5a.crown.json",
+      "layoutBasis": {
+        "widthPx": 1236,
+        "heightPx": 2549,
+        "densityDpi": 568,
+        "density": 3.549999952316284,
         "orientation": "portrait"
       }
     },

@@ -1,7 +1,7 @@
 {
   "kind": "crown-profile-index",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T07:16:02Z",
+  "generatedAt": "2026-12-22T18:34:34Z",
   "profiles": [
     {
       "bundleId": "crown.crown-profile.3dc63735",
@@ -356,6 +356,23 @@
         "heightPx": 3200,
         "densityDpi": 480,
         "density": 3,
+        "orientation": "portrait"
+      }
+    },
+    {
+      "bundleId": "crown.crown-profile.8ed32bb9",
+      "name": "赛雷卡 可用",
+      "summary": "",
+      "author": "sproutowo",
+      "game": "赛雷卡",
+      "tags": [],
+      "updatedAt": "2026-12-22T18:34:34Z",
+      "url": "../profiles/crown-profile/crown-profile-8ed32bb9.crown.json",
+      "layoutBasis": {
+        "widthPx": 1216,
+        "heightPx": 2640,
+        "densityDpi": 560,
+        "density": 3.5,
         "orientation": "portrait"
       }
     },
